@@ -10,3 +10,7 @@
 - 2026-11-24 13:03 (Paris) — **DYCOM INDUSTRIES INC (DY)** : Le chiffre d’affaires est en hausse (+42 %) — [communiqué](https://www.sec.gov/Archives/edgar/data/67215/000006721526000048/dyfy2027q3earningsreleasee.htm)
 - 2026-11-24 22:09 (Paris) — **Dell Technologies Inc. (DELL)** : Le chiffre d’affaires a doublé (+103 %) — [communiqué](https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/exhibit991earnings8kq3fy27.htm)
 - 2026-11-30 22:09 (Paris) — **Rubrik, Inc. (RBRK)** : Le chiffre d’affaires est en hausse (+32 %) — [communiqué](https://www.sec.gov/Archives/edgar/data/1943896/000194389626000063/rubrikinc-991pressrelease1.htm)
+- 2026-12-01 22:05 (Paris) — **NetApp, Inc. (NTAP)** : Le chiffre d’affaires est en hausse (+35 %) — [communiqué](https://www.sec.gov/Archives/edgar/data/1002047/000119312526483686/ntap-ex99_1.htm)
+- 2026-12-01 22:06 (Paris) — **Marvell Technology, Inc. (MRVL)** : Le chiffre d’affaires est en très forte hausse (+52 %) — [communiqué](https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630963d1_ex99-1.htm)
+- 2026-12-01 22:11 (Paris) — **Credo Technology Group Holding Ltd (CRDO)** : Le chiffre d’affaires a doublé (+102 %) — [communiqué](https://www.sec.gov/Archives/edgar/data/1807794/000162828026076473/credoq22027ex-991.htm)
+- 2026-12-01 22:16 (Paris) — **OOMA INC (OOMA)** : Le chiffre d’affaires est en hausse (+27 %) — [communiqué](https://www.sec.gov/Archives/edgar/data/1327688/000132768826000023/ooma-ex99_1.htm)
