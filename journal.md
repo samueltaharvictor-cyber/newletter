@@ -14,3 +14,7 @@
 - 2026-12-01 22:06 (Paris) — **Marvell Technology, Inc. (MRVL)** : Le chiffre d’affaires est en très forte hausse (+52 %) — [communiqué](https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630963d1_ex99-1.htm)
 - 2026-12-01 22:11 (Paris) — **Credo Technology Group Holding Ltd (CRDO)** : Le chiffre d’affaires a doublé (+102 %) — [communiqué](https://www.sec.gov/Archives/edgar/data/1807794/000162828026076473/credoq22027ex-991.htm)
 - 2026-12-01 22:16 (Paris) — **OOMA INC (OOMA)** : Le chiffre d’affaires est en hausse (+27 %) — [communiqué](https://www.sec.gov/Archives/edgar/data/1327688/000132768826000023/ooma-ex99_1.htm)
+- 2026-12-02 22:06 (Paris) — **Snowflake Inc. (SNOW)** : Le chiffre d’affaires a doublé (+129 %) — [communiqué](https://www.sec.gov/Archives/edgar/data/1640147/000164014726000046/fy2027q3earnings.htm)
+- 2026-12-02 22:09 (Paris) — **FIVE BELOW, INC (FIVE)** : Le chiffre d’affaires est en hausse (+25 %) — [communiqué](https://www.sec.gov/Archives/edgar/data/1177609/000117760926000083/q32026fivebelowexhibit991.htm)
+- 2026-12-02 22:10 (Paris) — **Netskope Inc (NTSK)** : Le chiffre d’affaires est en hausse (+27 %) — [communiqué](https://www.sec.gov/Archives/edgar/data/2063196/000119312526485197/ntsk-ex99_1.htm)
+- 2026-12-02 22:15 (Paris) — **Blue Bird Corp (BLBD)** : Le chiffre d’affaires est en hausse (+47 %) — [communiqué](https://www.sec.gov/Archives/edgar/data/1589526/000158952626000068/a2026q4resultsreleaseex991.htm)
