@@ -18,3 +18,4 @@
 - 2026-12-02 22:09 (Paris) — **FIVE BELOW, INC (FIVE)** : Le chiffre d’affaires est en hausse (+25 %) — [communiqué](https://www.sec.gov/Archives/edgar/data/1177609/000117760926000083/q32026fivebelowexhibit991.htm)
 - 2026-12-02 22:10 (Paris) — **Netskope Inc (NTSK)** : Le chiffre d’affaires est en hausse (+27 %) — [communiqué](https://www.sec.gov/Archives/edgar/data/2063196/000119312526485197/ntsk-ex99_1.htm)
 - 2026-12-02 22:15 (Paris) — **Blue Bird Corp (BLBD)** : Le chiffre d’affaires est en hausse (+47 %) — [communiqué](https://www.sec.gov/Archives/edgar/data/1589526/000158952626000068/a2026q4resultsreleaseex991.htm)
+- 2026-12-03 13:04 (Paris) — **KROGER CO (KR)** : Le chiffre d’affaires est en hausse (+27 %) — [communiqué](https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm)
