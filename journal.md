@@ -19,3 +19,4 @@
 - 2026-12-02 22:10 (Paris) — **Netskope Inc (NTSK)** : Le chiffre d’affaires est en hausse (+27 %) — [communiqué](https://www.sec.gov/Archives/edgar/data/2063196/000119312526485197/ntsk-ex99_1.htm)
 - 2026-12-02 22:15 (Paris) — **Blue Bird Corp (BLBD)** : Le chiffre d’affaires est en hausse (+47 %) — [communiqué](https://www.sec.gov/Archives/edgar/data/1589526/000158952626000068/a2026q4resultsreleaseex991.htm)
 - 2026-12-03 13:04 (Paris) — **KROGER CO (KR)** : Le chiffre d’affaires est en hausse (+27 %) — [communiqué](https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm)
+- 2026-12-03 22:05 (Paris) — **ARGAN INC (AGX)** : Le chiffre d’affaires est en très forte hausse (+64 %) — [communiqué](https://www.sec.gov/Archives/edgar/data/100591/000110465926134320/agx-ex99d1.htm)
