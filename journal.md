@@ -20,3 +20,5 @@
 - 2026-12-02 22:15 (Paris) — **Blue Bird Corp (BLBD)** : Le chiffre d’affaires est en hausse (+47 %) — [communiqué](https://www.sec.gov/Archives/edgar/data/1589526/000158952626000068/a2026q4resultsreleaseex991.htm)
 - 2026-12-03 13:04 (Paris) — **KROGER CO (KR)** : Le chiffre d’affaires est en hausse (+27 %) — [communiqué](https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm)
 - 2026-12-03 22:05 (Paris) — **ARGAN INC (AGX)** : Le chiffre d’affaires est en très forte hausse (+64 %) — [communiqué](https://www.sec.gov/Archives/edgar/data/100591/000110465926134320/agx-ex99d1.htm)
+- 2026-12-08 13:08 (Paris) — **BRADY CORP (BRC)** : Le chiffre d’affaires est en très forte hausse (+79 %) — [communiqué](https://www.sec.gov/Archives/edgar/data/746598/000074659826000060/exhibit991pressrelease1031.htm)
+- 2026-12-08 22:24 (Paris) — **Navan, Inc. (NAVN)** : Le chiffre d’affaires est en hausse (+40 %) — [communiqué](https://www.sec.gov/Archives/edgar/data/1639723/000162828026077939/exhibit991-q327earningspre.htm)
