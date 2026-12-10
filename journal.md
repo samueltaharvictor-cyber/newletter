@@ -22,3 +22,6 @@
 - 2026-12-03 22:05 (Paris) — **ARGAN INC (AGX)** : Le chiffre d’affaires est en très forte hausse (+64 %) — [communiqué](https://www.sec.gov/Archives/edgar/data/100591/000110465926134320/agx-ex99d1.htm)
 - 2026-12-08 13:08 (Paris) — **BRADY CORP (BRC)** : Le chiffre d’affaires est en très forte hausse (+79 %) — [communiqué](https://www.sec.gov/Archives/edgar/data/746598/000074659826000060/exhibit991pressrelease1031.htm)
 - 2026-12-08 22:24 (Paris) — **Navan, Inc. (NAVN)** : Le chiffre d’affaires est en hausse (+40 %) — [communiqué](https://www.sec.gov/Archives/edgar/data/1639723/000162828026077939/exhibit991-q327earningspre.htm)
+- 2026-12-09 14:57 (Paris) — **SIFCO INDUSTRIES INC (SIF)** : Le chiffre d’affaires est en hausse (+32 %) — [communiqué](https://www.sec.gov/Archives/edgar/data/90168/000162828026078034/ex991sif009302026pressrele.htm)
+- 2026-12-09 22:15 (Paris) — **FREQUENCY ELECTRONICS INC (FEIM)** : Le chiffre d’affaires est en hausse (+35 %) — [communiqué](https://www.sec.gov/Archives/edgar/data/39020/000118518526005898/feimex99-1.htm)
+- 2026-12-09 22:17 (Paris) — **Broadcom Inc. (AVGO)** : Le chiffre d’affaires est en très forte hausse (+97 %) — [communiqué](https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm)
