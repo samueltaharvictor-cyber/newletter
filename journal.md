@@ -28,3 +28,4 @@
 - 2026-12-10 13:13 (Paris) — **CIENA CORP (CIEN)** : Le chiffre d’affaires est en hausse (+33 %) — [communiqué](https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/ex9912026q4earningspressre.htm)
 - 2026-12-10 14:07 (Paris) — **Rent the Runway, Inc. (RENT)** : Le chiffre d’affaires est en hausse (+25 %) — [communiqué](https://www.sec.gov/Archives/edgar/data/1468327/000146832726000107/q32026earningsrelease.htm)
 - 2026-12-10 22:05 (Paris) — **Planet Labs PBC (PL)** : Le chiffre d’affaires est en hausse (+32 %) — [communiqué](https://www.sec.gov/Archives/edgar/data/1836833/000119312526493171/pl-ex99_1.htm)
+- 2026-12-11 14:55 (Paris) — **BUTLER NATIONAL CORP (BUKS)** : Le chiffre d’affaires est en hausse (+48 %) — [communiqué](https://www.sec.gov/Archives/edgar/data/15847/000001584726000056/a103126pressrelease-filing.htm)
