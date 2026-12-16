@@ -32,3 +32,4 @@
 - 2026-12-14 12:30 (Paris) — **Zedge, Inc. (ZDGE)** : Le chiffre d’affaires a quadruplé (+934 %) — [communiqué](https://www.sec.gov/Archives/edgar/data/1667313/000121390026129094/ea031500801ex99-1.htm)
 - 2026-12-14 22:05 (Paris) — **KESTRA MEDICAL TECHNOLOGIES, LTD. (KMTS)** : Le chiffre d’affaires est en très forte hausse (+50 %) — [communiqué](https://www.sec.gov/Archives/edgar/data/1877184/000119312526495917/ck0001877184-ex99_1.htm)
 - 2026-12-14 22:15 (Paris) — **ORACLE CORP (ORCL)** : Le chiffre d’affaires est en hausse (+38 %) — [communiqué](https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm)
+- 2026-12-15 22:18 (Paris) — **Genasys Inc. (GNSS)** : Le chiffre d’affaires est en hausse (+26 %) — [communiqué](https://www.sec.gov/Archives/edgar/data/924383/000119312526497524/gnss-ex99_1.htm)
