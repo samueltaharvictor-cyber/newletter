@@ -34,3 +34,5 @@
 - 2026-12-14 22:15 (Paris) — **ORACLE CORP (ORCL)** : Le chiffre d’affaires est en hausse (+38 %) — [communiqué](https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm)
 - 2026-12-15 22:18 (Paris) — **Genasys Inc. (GNSS)** : Le chiffre d’affaires est en hausse (+26 %) — [communiqué](https://www.sec.gov/Archives/edgar/data/924383/000119312526497524/gnss-ex99_1.htm)
 - 2026-12-16 13:30 (Paris) — **SideChannel, Inc. (SDCH)** : Le chiffre d’affaires est en hausse (+45 %) — [communiqué](https://www.sec.gov/Archives/edgar/data/1022505/000149315226056957/ex99-1.htm)
+- 2026-12-17 14:00 (Paris) — **NEUROONE MEDICAL TECHNOLOGIES Corp (NMTC)** : Le chiffre d’affaires est en hausse (+39 %) — [communiqué](https://www.sec.gov/Archives/edgar/data/1500198/000121390026130282/ea031562301ex99-1.htm)
+- 2026-12-17 14:57 (Paris) — **INNOVATIVE SOLUTIONS & SUPPORT INC (IA)** : Le chiffre d’affaires est en très forte hausse (+55 %) — [communiqué](https://www.sec.gov/Archives/edgar/data/836690/000110465926138117/tm2632106d1_ex99-1.htm)
