@@ -37,3 +37,4 @@
 - 2026-12-17 14:00 (Paris) — **NEUROONE MEDICAL TECHNOLOGIES Corp (NMTC)** : Le chiffre d’affaires est en hausse (+39 %) — [communiqué](https://www.sec.gov/Archives/edgar/data/1500198/000121390026130282/ea031562301ex99-1.htm)
 - 2026-12-17 14:57 (Paris) — **INNOVATIVE SOLUTIONS & SUPPORT INC (IA)** : Le chiffre d’affaires est en très forte hausse (+55 %) — [communiqué](https://www.sec.gov/Archives/edgar/data/836690/000110465926138117/tm2632106d1_ex99-1.htm)
 - 2026-12-17 22:08 (Paris) — **Mission Produce, Inc. (AVO)** : Le chiffre d’affaires est en très forte hausse (+50 %) — [communiqué](https://www.sec.gov/Archives/edgar/data/1802974/000180297426000053/exh991avoq42026earningsrel.htm)
+- 2026-12-23 23:06 (Paris) — **SRX Global Inc. (SRXH)** : Le chiffre d’affaires est en très forte hausse (+92 %) — [communiqué](https://www.sec.gov/Archives/edgar/data/1471727/000149315226058209/ex99-1.htm)
